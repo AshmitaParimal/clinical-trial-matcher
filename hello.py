@@ -1,0 +1,1 @@
+print("Clinical Trial Matcher starting!")
