@@ -2,7 +2,11 @@ import requests
 import json
 
 url = "https://clinicaltrials.gov/api/v2/studies"
-params = {"query.cond": "diabetes", "pageSize": 100}
+params = {
+    "query.cond": "diabetes",
+    "pageSize": 100,
+    "filter.overallStatus": "RECRUITING|NOT_YET_RECRUITING",
+}
 
 trials = []
 
