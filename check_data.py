@@ -21,3 +21,8 @@ for trial in trials:
 
 print("Duplicate IDs:", len(ids) - len(set(ids)))
 print(Counter(statuses))
+print("\nMinimum age formats:")
+print(set(str(trial["min_age"]) for trial in trials))
+
+print("\nMaximum age formats:")
+print(set(str(trial["max_age"]) for trial in trials))
