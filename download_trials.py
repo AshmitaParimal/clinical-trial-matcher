@@ -1,14 +1,35 @@
 import requests
+import json
 
 url = "https://clinicaltrials.gov/api/v2/studies"
-params = {"query.cond": "diabetes", "pageSize": 3}
+params = {"query.cond": "diabetes", "pageSize": 100}
 
 response = requests.get(url, params=params, timeout=30)
-print("Status code:", response.status_code)
 response.raise_for_status()
-
 data = response.json()
 
+trials = []
+
 for study in data["studies"]:
-    info = study["protocolSection"]["identificationModule"]
-    print(info["nctId"], "-", info["briefTitle"])
+    sections = study["protocolSection"]
+    ident = sections.get("identificationModule", {})
+    desc = sections.get("descriptionModule", {})
+    elig = sections.get("eligibilityModule", {})
+    status = sections.get("statusModule", {})
+
+    trial = {
+        "id": ident.get("nctId"),
+        "title": ident.get("briefTitle"),
+        "summary": desc.get("briefSummary"),
+        "status": status.get("overallStatus"),
+        "criteria": elig.get("eligibilityCriteria"),
+        "sex": elig.get("sex"),
+        "min_age": elig.get("minimumAge"),
+        "max_age": elig.get("maximumAge"),
+    }
+    trials.append(trial)
+
+with open("trials_raw.json", "w") as file:
+    json.dump(trials, file, indent=2)
+
+print("Saved", len(trials), "trials")
