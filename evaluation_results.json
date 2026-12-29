@@ -1,0 +1,152 @@
+[
+  {
+    "query": "type 2 diabetes medication",
+    "id": "NCT07902726",
+    "relevant": false
+  },
+  {
+    "query": "type 2 diabetes medication",
+    "id": "NCT05345327",
+    "relevant": true
+  },
+  {
+    "query": "type 2 diabetes medication",
+    "id": "NCT07527078",
+    "relevant": true
+  },
+  {
+    "query": "type 1 diabetes in children",
+    "id": "NCT05498974",
+    "relevant": true
+  },
+  {
+    "query": "type 1 diabetes in children",
+    "id": "NCT06897904",
+    "relevant": false
+  },
+  {
+    "query": "type 1 diabetes in children",
+    "id": "NCT03369821",
+    "relevant": false
+  },
+  {
+    "query": "diet for blood sugar control",
+    "id": "NCT06273631",
+    "relevant": true
+  },
+  {
+    "query": "diet for blood sugar control",
+    "id": "NCT06934707",
+    "relevant": true
+  },
+  {
+    "query": "diet for blood sugar control",
+    "id": "NCT03710928",
+    "relevant": false
+  },
+  {
+    "query": "exercise and diabetes",
+    "id": "NCT04442451",
+    "relevant": true
+  },
+  {
+    "query": "exercise and diabetes",
+    "id": "NCT06993454",
+    "relevant": true
+  },
+  {
+    "query": "exercise and diabetes",
+    "id": "NCT05188027",
+    "relevant": false
+  },
+  {
+    "query": "diabetic foot ulcers",
+    "id": "NCT07188337",
+    "relevant": true
+  },
+  {
+    "query": "diabetic foot ulcers",
+    "id": "NCT07781917",
+    "relevant": false
+  },
+  {
+    "query": "diabetic foot ulcers",
+    "id": "NCT07021222",
+    "relevant": false
+  },
+  {
+    "query": "diabetes and kidney disease",
+    "id": "NCT05476627",
+    "relevant": true
+  },
+  {
+    "query": "diabetes and kidney disease",
+    "id": "NCT03716401",
+    "relevant": true
+  },
+  {
+    "query": "diabetes and kidney disease",
+    "id": "NCT06843304",
+    "relevant": true
+  },
+  {
+    "query": "gestational diabetes during pregnancy",
+    "id": "NCT07459907",
+    "relevant": true
+  },
+  {
+    "query": "gestational diabetes during pregnancy",
+    "id": "NCT07806695",
+    "relevant": false
+  },
+  {
+    "query": "gestational diabetes during pregnancy",
+    "id": "NCT07034261",
+    "relevant": false
+  },
+  {
+    "query": "diabetes prevention in prediabetes",
+    "id": "NCT07525622",
+    "relevant": false
+  },
+  {
+    "query": "diabetes prevention in prediabetes",
+    "id": "NCT07289880",
+    "relevant": false
+  },
+  {
+    "query": "diabetes prevention in prediabetes",
+    "id": "NCT07854002",
+    "relevant": true
+  },
+  {
+    "query": "continuous glucose monitoring",
+    "id": "NCT06046833",
+    "relevant": true
+  },
+  {
+    "query": "continuous glucose monitoring",
+    "id": "NCT07919236",
+    "relevant": false
+  },
+  {
+    "query": "continuous glucose monitoring",
+    "id": "NCT07970066",
+    "relevant": true
+  },
+  {
+    "query": "diabetic eye disease",
+    "id": "NCT06955611",
+    "relevant": false
+  },
+  {
+    "query": "diabetic eye disease",
+    "id": "NCT07726381",
+    "relevant": true
+  },
+  {
+    "query": "diabetic eye disease",
+    "id": "NCT07149142",
+    "relevant": false
+  }
+]
