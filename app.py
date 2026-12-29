@@ -8,6 +8,8 @@ import chromadb
 import pandas as pd
 import streamlit as st
 import requests
+import time
+from google.genai import errors
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
@@ -306,14 +308,14 @@ def explore():
     st.download_button("Download table (CSV)", table.to_csv(index=False), "trials.csv")
 
 
-def find_matches(query, age, sex):
+def find_matches(query, age, sex, limit):
     results = collection.query(query_embeddings=model.encode([query]), n_results=collection.count())
     matches = []
     for trial_id, distance in zip(results["ids"][0], results["distances"][0]):
         t = trials[trial_id]
         if passes_filters(t, age, sex):
             matches.append((trial_id, 1 - distance))
-    return matches[:3]
+    return matches[:limit]
 
 
 def explain(patient, matches):
@@ -325,8 +327,20 @@ Return a JSON list with keys "id", "verdict" (Possibly relevant, Appears not to 
 Use "Appears not to fit" if an exclusion criterion matches. Use "Cannot join" if only existing data is used.
 Trials: {json.dumps(records)}"""
     client = genai.Client(http_options=types.HttpOptions(timeout=120000))
-    response = client.models.generate_content(model="gemini-3.5-flash-lite", contents=prompt,
-        config=types.GenerateContentConfig(response_mime_type="application/json"))
+
+    for attempt in range(3):
+        try:
+            response = client.models.generate_content(
+                model="gemini-3.5-flash-lite",
+                contents=prompt,
+                config=types.GenerateContentConfig(response_mime_type="application/json"),
+            )
+            break
+        except errors.ServerError:
+            if attempt == 2:
+                raise
+            time.sleep(5 * (attempt + 1))
+
     return {item["id"]: item for item in json.loads(response.text)}
 
 def find():
@@ -337,14 +351,15 @@ def find():
         age = st.number_input("Age", 0, 120, 45)
         sex = st.selectbox("Sex", ["Female", "Male"]).upper()
         history = st.text_area("History (made up)")
+        limit = st.slider("Number of trials", 1, 10, 3)
         if st.form_submit_button("Find matching trials", type="primary") and condition.strip():
-            matches = find_matches(f"{condition}. {history}", age, sex)
+            matches = find_matches(f"{condition}. {history}", age, sex, limit)
             notes = {}
             try:
                 with st.spinner("Writing explanations..."):
                     notes = explain(f"age {age}, sex {sex}, {condition}. {history}", matches)
             except Exception as error:
-                st.error(f"Explanations are unavailable: {error}")
+                st.warning("The AI explanation service is busy or unavailable. Your trial results are still shown. Please try again shortly.")
             st.session_state.results = (matches, notes)
     with right:
         matches, notes = st.session_state.get("results", ([], {}))
