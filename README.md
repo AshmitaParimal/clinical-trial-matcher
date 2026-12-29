@@ -1,10 +1,13 @@
 # Clinical Trial Matcher
 
-MedQuest Trials: AI-Powered Clinical Trial Research Discovery Platform that helps users explore clinical trials relevant to a medical condition or research interest.
+## MedQuest Trials: 
+- AI-Powered Clinical Trial Research Discovery Platform that helps users explore clinical trials relevant to a medical condition or research interest.
 
-Global problem: Finding relevant clinical trials can be difficult because trial information is spread across large databases, descriptions contain technical language, and searching only by keywords can miss studies that discuss the same topic differently.
+## Problem: 
+- Finding relevant clinical trials can be difficult because trial information is spread across large databases, descriptions contain technical language, and searching only by keywords can miss studies that discuss the same topic differently.
 
-Solution/Project Overview: MedQuest Trials integrates semantic search, structured filtering, data preprocessing and cleaning, Retrieval-Augmented Generation (RAG), and a ChromaDB vector database with Google Gemini (LLM) via Google GenAI SDK (RestAPI) to deliver contextual, AI-generated explanations—making clinical-trial information easier to discover, evaluate, compare, and understand.
+## Solution/Project Overview: 
+- MedQuest Trials integrates semantic search, structured filtering, data preprocessing and cleaning, Retrieval-Augmented Generation (RAG), and a ChromaDB vector database with Google Gemini (LLM) via Google GenAI SDK (RestAPI) to deliver contextual, AI-generated explanations—making clinical-trial information easier to discover, evaluate, compare, and understand.
 
 ## Technical Stack
 
