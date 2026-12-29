@@ -6,32 +6,33 @@ Global problem: Finding relevant clinical trials can be difficult because trial 
 
 Solution/Project Overview: MedQuest Trials integrates semantic search, structured filtering, data preprocessing and cleaning, Retrieval-Augmented Generation (RAG), and a ChromaDB vector database with Google Gemini (LLM) via Google GenAI SDK (RestAPI) to deliver contextual, AI-generated explanations—making clinical-trial information easier to discover, evaluate, compare, and understand.
 
-Technical Stack: 
-Python: Core application logic, data processing and backend development
-Streamlit: Interactive web application and dashboard development
-ClinicalTrials.gov API v2: REST API integration and clinical-trial data retrieval
-Pandas: Data preprocessing, cleaning and structuring
-Sentence Transformers (all-MiniLM-L6-v2): NLP, text embeddings and semantic representation
-ChromaDB: Vector database storage and similarity-based retrieval
-Google Gemini API: LLM integration and RAG-based contextual explanations
-Requests: API communication and retrieval of study contact information
-Altair: Data visualisation and interactive charts
-python-dotenv: Environment variable and API credential management
+## Technical Stack
 
-Skills Demonstrated:
+- **Python:** Core application logic, data processing and backend development.
+- **Streamlit:** Interactive web application and dashboard development.
+- **ClinicalTrials.gov API v2:** REST API integration and clinical-trial data retrieval.
+- **Pandas:** Data preprocessing, cleaning and structuring.
+- **Sentence Transformers (`all-MiniLM-L6-v2`):** NLP, text embeddings and semantic representation.
+- **ChromaDB:** Vector database storage and similarity-based retrieval.
+- **Google Gemini API:** LLM integration and RAG-based contextual explanations.
+- **Requests:** API communication and retrieval of study contact information.
+- **Altair:** Data visualisation and interactive charts.
+- **python-dotenv:** Environment variable and API credential management.
 
-Python programming and application development
-REST API integration and JSON data handling
-Data cleaning and preprocessing
-Natural Language Processing (NLP)
-Text embeddings and semantic similarity search
-Vector databases and information retrieval
-Retrieval-Augmented Generation (RAG)
-Large Language Model (LLM) API integration
-Prompt engineering and contextual response generation
-Interactive dashboard development
-Data visualisation
-Environment and API key management
+## Skills Demonstrated
+
+- Python programming and application development
+- REST API integration and JSON data handling
+- Data cleaning and preprocessing
+- Natural Language Processing (NLP)
+- Text embeddings and semantic similarity search
+- Vector databases and information retrieval
+- Retrieval-Augmented Generation (RAG)
+- Large Language Model (LLM) API integration
+- Prompt engineering and contextual response generation
+- Interactive dashboard development
+- Data visualisation
+- Environment and API key management
 
 Dataset:
 
