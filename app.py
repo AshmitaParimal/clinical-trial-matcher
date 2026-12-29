@@ -12,6 +12,7 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 from sentence_transformers import SentenceTransformer
+from filters import passes_filters
 
 APP = "MedQuest Trials"
 COLORS = ["#8E1B5C", "#2F6690", "#2A9D8F", "#E09F3E", "#C2548F", "#6D597A"]
@@ -310,8 +311,7 @@ def find_matches(query, age, sex):
     matches = []
     for trial_id, distance in zip(results["ids"][0], results["distances"][0]):
         t = trials[trial_id]
-        low, high = t["min_age_months"], t["max_age_months"]
-        if (low is None or age * 12 >= low) and (high is None or age * 12 <= high) and t["sex"] in ["ALL", sex]:
+        if passes_filters(t, age, sex):
             matches.append((trial_id, 1 - distance))
     return matches[:3]
 

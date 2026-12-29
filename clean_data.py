@@ -1,21 +1,5 @@
 import json
-# Function to convert age into months
-def convert_age_to_months(age):
-    if age is None:
-        return None
-
-    number, unit = age.split()
-    number = int(number)
-
-    if unit in ["Year", "Years"]:
-        return number * 12
-
-    elif unit in ["Month", "Months"]:
-        return number
-
-    else:
-        return None
-
+from filters import convert_age_to_months
 
 # Load the original trial data
 with open("trials_raw.json", "r") as file:
