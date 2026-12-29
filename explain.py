@@ -35,8 +35,10 @@ for trial_id in results["ids"][0]:
         break
 
 prompt = f"""Profile (made up): age {age}, sex {sex}, {history}.
-For each trial below, explain in simple words why it may be relevant and what still needs checking.
-Use only the information given. Do not decide eligibility or give medical advice.
+Start each trial with its exact ID and title.
+If the profile matches an exclusion criterion, begin with "Appears not to fit" and say why.
+NOT_YET_RECRUITING means recruitment has not opened yet. It is different from a study that only uses existing data.
+If a study only uses existing data, say that nobody new can join. For every trial, after any warning, still give "Relevance" and "What still needs checking".
 
 Trials:
 {json.dumps(matches, indent=2)}"""
