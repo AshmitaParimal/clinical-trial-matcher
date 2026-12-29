@@ -7,7 +7,7 @@ def convert_age_to_months(age):
     number, unit = age.split()
     number = int(number)
 
-    if unit == "Years":
+    if unit in ["Year", "Years"]:
         return number * 12
 
     elif unit in ["Month", "Months"]:

@@ -584,7 +584,7 @@
     "sex": "ALL",
     "min_age": "1 Year",
     "max_age": "25 Years",
-    "min_age_months": null,
+    "min_age_months": 12,
     "max_age_months": 300
   },
   {
