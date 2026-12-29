@@ -7,7 +7,7 @@
 - Finding relevant clinical trials can be difficult because trial information is spread across large databases, descriptions contain technical language, and searching only by keywords can miss studies that discuss the same topic differently.
 
 ## Solution/Project Overview: 
-- MedQuest Trials integrates semantic search, structured filtering, data preprocessing and cleaning, Retrieval-Augmented Generation (RAG), and a ChromaDB vector database with Google Gemini (LLM) via Google GenAI SDK (RestAPI) to deliver contextual, AI-generated explanations—making clinical-trial information easier to discover, evaluate, compare, and understand.
+- MedQuest Trials integrates semantic search, structured filtering, data preprocessing and cleaning, Retrieval-Augmented Generation (**RAG**), and a **ChromaDB** vector database with Google **Gemini (LLM)** via Google **GenAI** SDK (**RestAPI**) to deliver contextual, AI-generated explanations—making clinical-trial information easier to discover, evaluate, compare, and understand.
 
 ## Technical Stack
 
@@ -36,6 +36,22 @@
 - Interactive dashboard development
 - Data visualisation
 - Environment and API key management
+
+## Screenshots
+
+### Home
+![Home page](screenshots/home.png)
+
+### Trial search
+![Trial search results](screenshots/FindTrial_1.png)
+![Trial search results](screenshots/FindTrial_2.png)
+
+### Research overview
+![Research overview charts](screenshots/overview1.png)
+![Research overview charts](screenshots/overview2.png)
+
+### Browses all trials
+![Explore all trials](screenshots/ExploreTrials.png)
 
 Dataset:
 
