@@ -4,3 +4,4 @@ __pycache__/
 chroma_db/
 .DS_Store
 trials_raw.json
+chroma_db/
