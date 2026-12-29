@@ -6,3 +6,5 @@ chroma_db/
 trials_raw.json
 chroma_db/
 .env
+trials_extra.json
+profile.json
